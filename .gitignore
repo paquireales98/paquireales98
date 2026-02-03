@@ -1,0 +1,26 @@
+# --- Archivos de Matlab y datos temporales ---
+*.asv
+*.autosave
+*.slxc
+configuraciones.mat
+simulation_workspace.mat
+results_complete.mat
+results_summary.mat
+
+# --- Carpetas de Resultados (No subir a la nube) ---
+results/
+daily_outputs/
+hydrus_work/
+plots/
+
+# --- Archivos de salida de HYDRUS ---
+*.out
+# LEVEL_01.DIR
+
+# --- Archivos de sistema ---
+Thumbs.db
+Desktop.ini
+
+guia_git.txt
+Notas_reuniones.txt
+promps_chatgpt.txt
